@@ -1,0 +1,75 @@
+body {
+    padding: 0;
+    margin: 0;
+    background-color: rgb(26, 26, 26);
+}
+
+::-webkit-scrollbar {
+    display: none;
+    /* Скрывает полосу прокрутки */
+}
+
+
+
+#Topline {
+    width: 100%;
+    height: 100px;
+    padding: 0;
+    margin: 0;
+    position: fixed;
+}
+
+#WrapperTop {
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+#WrapperTop>ul {
+    width: 25%;
+    height: 100%;
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+#WrapperTop>ul>li {
+    text-decoration: none;
+    font-size: 30px;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    transition: all 1s;
+    width: 100%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    height: 100%;
+}
+
+#WrapperTop>ul>li:hover {
+    transform: scale(1.05);
+    transition: all 0.5s;
+    background-color: rgb(240, 13, 13);
+    cursor: pointer;
+}
+
+#WrapperTop>ul>li>a {
+    cursor: pointer;
+    text-decoration: none;
+    color: rgb(255, 255, 254);
+    font-family: "Rubik dirt";
+}
+
+#Profile {
+    cursor: pointer;
+    color: orangered;
+}
+
+#Wrapper1 {
+    width: 100%;
+    height: 2000px;
+}

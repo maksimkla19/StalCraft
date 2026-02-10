@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Book form</title>
+</head>
+<body>
+
+<h1 th:text="${book.id == null ? 'Добавить книгу' : 'Редактировать книгу'}"></h1>
+
+
+    <form th:action="${book.id == null ? '/books' : '/books/update'}"
+          th:object="${book}"
+          method="post">
+
+
+    <input type="hidden" th:field="*{id}"/>
+
+    <div>
+        <label>Название:</label>
+        <input type="text" th:field="*{name}" required>
+    </div>
+
+    <div>
+        <label>Цена:</label>
+        <input type="number" th:field="*{price}" required>
+    </div>
+
+    <div>
+        <label>Жанр:</label>
+        <input type="text" th:field="*{genre}" required>
+    </div>
+
+    <button type="submit">💾 Сохранить</button>
+</form>
+
+<a href="/books">⬅ Назад</a>
+
+</body>
+</html>
